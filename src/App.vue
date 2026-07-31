@@ -48,7 +48,7 @@ const clear = () => {
     </p>
   </div>
 
-  <div class="culculateContainer">
+  <div class="calculateContainer">
     <p class="p-big">合計専用計算機</p>
     <p>価格: {{ priceText }} 円</p>
     <input type="number" v-model="priceText" placeholder="価格を入力" min="1" />
@@ -84,10 +84,8 @@ const clear = () => {
   font-size: 20px;
   color: red;
 }
-</style>
 
-<style scoped>
-.culculateContainer {
+.calculateContainer {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
