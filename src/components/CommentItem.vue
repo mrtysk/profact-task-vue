@@ -7,8 +7,8 @@ const props = defineProps({
 
 <template>
   <div class="commentList">
-    <p id="authorName">{{ authorName }}</p>
-    <p id="commentText">{{ commentText }}</p>
+    <p class="authorName">{{ authorName }}</p>
+    <p class="commentText">{{ commentText }}</p>
   </div>
 </template>
 
@@ -18,12 +18,12 @@ const props = defineProps({
   margin: 0 0 10px 0;
 }
 
-#authorName {
+.authorName {
   font-style: oblique;
   text-decoration: underline;
 }
 
-#commentText {
+.commentText {
   font-size: 20px;
 }
 </style>

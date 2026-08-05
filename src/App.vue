@@ -25,9 +25,7 @@ const comments = ref([
 <template>
   <div class="counterContainer">
     <p class="p-big">カウンターアプリ</p>
-    <span>
-      <CounterButton @click="increment">ここを押す</CounterButton>
-    </span>
+    <CounterButton @click="increment">ここを押す</CounterButton>
     <CounterButton @click="reset">リセット</CounterButton>
     <p>現在の数字: {{ count }}</p>
     <p id="achievement" v-if="count % 10 === 0 && count > 0">
